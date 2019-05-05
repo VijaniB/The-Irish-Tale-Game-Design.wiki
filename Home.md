@@ -1,5 +1,7 @@
 # The Irish Tale - Game Design
 
+![](https://github.com/VijaniB/The-Irish-Tale-Game-Design/blob/master/Wiki%20Images/game.jpg)
+
 [1.0 Overview](https://github.com/VijaniB/The-Irish-Tale-Game-Design/wiki/1.0-Overview) 
 
 [2.0 Gameplay and Meachanics](https://github.com/VijaniB/The-Irish-Tale-Game-Design/wiki/2.0-Gameplay-and-Meachanics)
